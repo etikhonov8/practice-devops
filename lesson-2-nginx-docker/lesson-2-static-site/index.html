@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Everest — Static Landing</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="logo" href="/">▲ EVEREST</a>
+    <nav>
+      <a href="#home">Главная</a>
+      <a href="#about">О нас</a>
+      <a href="#features">Возможности</a>
+      <a href="#gallery">Галерея</a>
+      <a href="#contact">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">Чистая статика</p>
+        <h1>Создавай. Развивай. Запускай.</h1>
+        <p>Небольшой учебный лендинг на чистом HTML, CSS и JavaScript.</p>
+        <div class="actions">
+          <a class="button primary" href="#features">Начать</a>
+          <a class="button secondary" href="#about">Узнать больше</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <p class="eyebrow">О проекте</p>
+      <h2>Простой статический сайт</h2>
+      <p>Этот сайт специально сделан для практики Docker и nginx. Здесь нет бэкенда и сборщика.</p>
+    </section>
+
+    <section id="features" class="section features">
+      <article><span>⚡</span><h3>Быстро</h3><p>Обычные HTML и CSS без лишней инфраструктуры.</p></article>
+      <article><span>▣</span><h3>Понятно</h3><p>Файлы сайта легко найти и проверить вручную.</p></article>
+      <article><span>★</span><h3>Удобно</h3><p>Идеальная основа для изучения nginx в Docker.</p></article>
+    </section>
+
+    <section id="gallery" class="section gallery">
+      <div class="card">01<br><small>HTML</small></div>
+      <div class="card">02<br><small>CSS</small></div>
+      <div class="card">03<br><small>JS</small></div>
+    </section>
+
+    <section id="contact" class="section">
+      <p class="eyebrow">Контакты</p>
+      <h2>Форма только для демонстрации</h2>
+      <form id="contact-form">
+        <input type="text" placeholder="Ваше имя" required>
+        <input type="email" placeholder="Email" required>
+        <button class="button primary" type="submit">Отправить</button>
+      </form>
+      <p id="form-message" class="message"></p>
+    </section>
+  </main>
+
+  <footer>Учебный статический сайт · Docker + nginx</footer>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
